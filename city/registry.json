@@ -1,0 +1,353 @@
+{
+ "b0": {
+  "url": "assets/kit.glb",
+  "node": "b0",
+  "size": [
+   20.4,
+   112.1,
+   26.1
+  ],
+  "solid": 1
+ },
+ "b1": {
+  "url": "assets/kit.glb",
+  "node": "b1",
+  "size": [
+   19,
+   89.1,
+   17.7
+  ],
+  "solid": 1
+ },
+ "b3": {
+  "url": "assets/kit.glb",
+  "node": "b3",
+  "size": [
+   29.1,
+   107,
+   26.4
+  ],
+  "solid": 1
+ },
+ "b4": {
+  "url": "assets/kit.glb",
+  "node": "b4",
+  "size": [
+   26.4,
+   149.9,
+   27.4
+  ],
+  "solid": 1
+ },
+ "b6": {
+  "url": "assets/kit.glb",
+  "node": "b6",
+  "size": [
+   24,
+   76.3,
+   23.5
+  ],
+  "solid": 1
+ },
+ "b7": {
+  "url": "assets/kit.glb",
+  "node": "b7",
+  "size": [
+   24.1,
+   84,
+   20.2
+  ],
+  "solid": 1
+ },
+ "b10": {
+  "url": "assets/kit.glb",
+  "node": "b10",
+  "size": [
+   13.9,
+   90.7,
+   30.1
+  ],
+  "solid": 1
+ },
+ "b11": {
+  "url": "assets/kit.glb",
+  "node": "b11",
+  "size": [
+   12.7,
+   81.6,
+   29.2
+  ],
+  "solid": 1
+ },
+ "b12": {
+  "url": "assets/kit.glb",
+  "node": "b12",
+  "size": [
+   19.3,
+   79.4,
+   27.3
+  ],
+  "solid": 1
+ },
+ "b14": {
+  "url": "assets/kit.glb",
+  "node": "b14",
+  "size": [
+   27.2,
+   65.1,
+   29.6
+  ],
+  "solid": 1
+ },
+ "b18": {
+  "url": "assets/kit.glb",
+  "node": "b18",
+  "size": [
+   22.9,
+   55.9,
+   20.6
+  ],
+  "solid": 1
+ },
+ "b19": {
+  "url": "assets/kit.glb",
+  "node": "b19",
+  "size": [
+   20.2,
+   58.6,
+   23.2
+  ],
+  "solid": 1
+ },
+ "b22": {
+  "url": "assets/kit.glb",
+  "node": "b22",
+  "size": [
+   20.1,
+   70,
+   21.3
+  ],
+  "solid": 1
+ },
+ "b25": {
+  "url": "assets/kit.glb",
+  "node": "b25",
+  "size": [
+   16.9,
+   59.4,
+   15.4
+  ],
+  "solid": 1
+ },
+ "b16": {
+  "url": "assets/kit.glb",
+  "node": "b16",
+  "size": [
+   28.5,
+   44,
+   35.9
+  ],
+  "solid": 1
+ },
+ "b17": {
+  "url": "assets/kit.glb",
+  "node": "b17",
+  "size": [
+   27.3,
+   36,
+   12.8
+  ],
+  "solid": 1
+ },
+ "b28": {
+  "url": "assets/kit.glb",
+  "node": "b28",
+  "size": [
+   36.4,
+   21.2,
+   20.8
+  ],
+  "solid": 1
+ },
+ "b33": {
+  "url": "assets/kit.glb",
+  "node": "b33",
+  "size": [
+   25.5,
+   29.5,
+   41.9
+  ],
+  "solid": 1
+ },
+ "b34": {
+  "url": "assets/kit.glb",
+  "node": "b34",
+  "size": [
+   31.6,
+   18.9,
+   34.2
+  ],
+  "solid": 1
+ },
+ "b36": {
+  "url": "assets/kit.glb",
+  "node": "b36",
+  "size": [
+   56.8,
+   14.7,
+   34.2
+  ],
+  "solid": 1
+ },
+ "b37": {
+  "url": "assets/kit.glb",
+  "node": "b37",
+  "size": [
+   24.2,
+   16.7,
+   38
+  ],
+  "solid": 1
+ },
+ "b38": {
+  "url": "assets/kit.glb",
+  "node": "b38",
+  "size": [
+   56.9,
+   14.4,
+   36.4
+  ],
+  "solid": 1
+ },
+ "b39": {
+  "url": "assets/kit.glb",
+  "node": "b39",
+  "size": [
+   40,
+   30.2,
+   36.3
+  ],
+  "solid": 1
+ },
+ "b41": {
+  "url": "assets/kit.glb",
+  "node": "b41",
+  "size": [
+   29,
+   16.3,
+   37.9
+  ],
+  "solid": 1
+ },
+ "b29": {
+  "url": "assets/kit.glb",
+  "node": "b29",
+  "size": [
+   28.5,
+   24.2,
+   28.5
+  ],
+  "solid": 1
+ },
+ "b30": {
+  "url": "assets/kit.glb",
+  "node": "b30",
+  "size": [
+   24.8,
+   23.4,
+   24.8
+  ],
+  "solid": 1
+ },
+ "b35": {
+  "url": "assets/kit.glb",
+  "node": "b35",
+  "size": [
+   20,
+   19.7,
+   34.8
+  ],
+  "solid": 1
+ },
+ "b40": {
+  "url": "assets/kit.glb",
+  "node": "b40",
+  "size": [
+   43.3,
+   19.6,
+   25.6
+  ],
+  "solid": 1
+ },
+ "apartments": {
+  "url": "assets/house.glb",
+  "height": 20,
+  "size": [
+   23.3,
+   20,
+   26.1
+  ],
+  "far": "assets/apartments_far.webp",
+  "solid": 1
+ },
+ "tower": {
+  "url": "assets/residential.glb",
+  "height": 80,
+  "size": [
+   42.3,
+   80,
+   44
+  ],
+  "far": "assets/tower_far.webp",
+  "solid": 1
+ },
+ "roundtower": {
+  "type": "round",
+  "map": "assets/brutalist.webp",
+  "size": [
+   42.6,
+   63.1,
+   42.6
+  ],
+  "solid": 1,
+  "round": 1
+ },
+ "warehouse": {
+  "type": "warehouse",
+  "size": [
+   45,
+   11,
+   27
+  ],
+  "solid": 1
+ },
+ "tank": {
+  "type": "tank",
+  "size": [
+   10,
+   14,
+   10
+  ],
+  "solid": 1,
+  "round": 1
+ },
+ "chimney": {
+  "type": "chimney",
+  "size": [
+   6,
+   55,
+   6
+  ],
+  "solid": 1,
+  "round": 1
+ },
+ "monument": {
+  "type": "monument",
+  "size": [
+   14,
+   60,
+   14
+  ],
+  "solid": 1
+ }
+}
